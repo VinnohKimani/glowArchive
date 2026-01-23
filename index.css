@@ -10,7 +10,7 @@ body {
   width: 100%;
 }
 #header {
-  background-color: pink;
+  background-color: deeppink;
   padding: 10px 20px;
 }
 .header-links {
@@ -18,13 +18,31 @@ body {
   gap: 20px;
 }
 
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 50%;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+/* .card img{
+  border-radius: 20px;
+} */
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+.container {
+  padding: 2px 16px;
+}
 .footer {
   width: 100%;
   padding: 20px 5px;
-  background: pink;
+  background: deeppink;
   text-align: center;
   border-top: 1px solid rgba(199, 154, 107, 0.3);
-  position: fixed;
   bottom: 0%;
 }
 
