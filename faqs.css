@@ -1,0 +1,33 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+#title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+#header {
+  background-color: deeppink;
+  padding: 10px 20px;
+}
+.header-links {
+  display: flex;
+  gap: 20px;
+}
+.footer {
+  width: 100%;
+  padding: 20px 5px;
+  background: deeppink;
+  text-align: center;
+  border-top: 1px solid rgba(199, 154, 107, 0.3);
+  bottom:0%;
+}
+
+.footer p {
+  font-size: 15px;
+  color: black;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+}
