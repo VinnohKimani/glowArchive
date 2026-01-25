@@ -12,6 +12,7 @@ body {
 #header {
   background-color: deeppink;
   padding: 10px 20px;
+  max-height: fit-content;
 }
 .header-links {
   display: flex;
@@ -72,6 +73,7 @@ body {
   padding: 16px 40px;
   background-color: #fff;
   border-bottom: 1px solid #eee;
+  border-radius: 10px;
 }
 .nav-links {
   list-style: none;
