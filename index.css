@@ -79,3 +79,30 @@ font-family: fantasy;
   box-sizing: border-box;
   font-family: Arial, sans-serif;
 }
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  #title {
+    flex-direction: column; /* Stacks the Logo and the Nav links */
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column; /* Stacks links vertically */
+    gap: 10px;
+    padding: 20px 0;
+    width: 100%;
+    align-items: center;
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links li a {
+    display: block; /* Makes the button easier to tap on mobile */
+    width: 80%;
+    margin: 0 auto;
+  }
+}
