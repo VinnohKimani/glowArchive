@@ -82,11 +82,13 @@ body {
 }
 .card h4 {
   font-size: xx-large;
+  font-family: fantasy;
   padding: 10px;
   color: #333;
 }
 .card p {
   font-size: medium;
+  font-family: fantasy;
   padding: 10px;
   flex-grow: 1;
 }
