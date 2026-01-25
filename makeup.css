@@ -63,6 +63,10 @@ body {
   font-size: xx-large;
   margin: 20px;
 }
+.category:hover{
+    cursor: pointer;
+    color: deeppink;
+}
 .cards-container {
   display: flex;
   flex-wrap: wrap;
