@@ -94,6 +94,7 @@ body {
   display: inline-block;
   background-color: deeppink;
   color: white;
+  margin-top: 10px;
   padding: 10px 15px;
   border-radius: 20px;
   text-decoration: none;
