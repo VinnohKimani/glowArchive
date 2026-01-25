@@ -9,6 +9,15 @@ body {
   align-items: center;
   width: 100%;
 }
+#title h1{
+  font-family: fantasy;
+    font-weight: bold;
+    color: white;
+}
+#title h1:hover{
+  cursor: pointer;
+  color:black;
+}
 #header {
   background-color: deeppink;
   padding: 10px 20px;
@@ -35,7 +44,7 @@ body {
 .nav-links li a {
   text-decoration: none;
   padding: 10px 10px;
-  /* border: 1px solid white; */
+font-family: fantasy;
   border-radius: 25px;
   color: black;
   font-size: 15px;
