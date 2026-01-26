@@ -132,9 +132,13 @@ body {
 
 .footer p {
   font-size: 15px;
-  color: black;
+  color: white;
   font-weight: 400;
   letter-spacing: 0.4px;
+}
+.footer p:hover{
+  cursor: pointer;
+  color: black;
 }
 /* Responsive Styles */
 @media (max-width: 768px) {
