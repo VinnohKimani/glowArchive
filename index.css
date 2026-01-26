@@ -6,7 +6,6 @@ body {
   margin: 0;
   background-image: url("images/landingpage.jpeg");
   background-size: cover;
-  background-repeat: no-repeat;
 }
 #title {
   display: flex;
@@ -69,7 +68,7 @@ body {
   border-top: 1px solid rgba(199, 154, 107, 0.3);
   bottom: 0%;
 }
-#content {
+/* #content {
   margin-top: 30px;
   padding: 50px;
 }
@@ -82,6 +81,54 @@ body {
   color: black;
 }
 #content p:hover {
+  cursor: pointer;
+} */
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px;
+}
+
+.hero-content {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  padding: 3rem;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-family: fantasy;
+  color: var(--primary-pink);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  font-family: fantasy;
+  margin-bottom: 2rem;
+  color: black;
+}
+
+.btn {
+  background:deeppink;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: fantasy;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+  letter-spacing: 1px;
   cursor: pointer;
 }
 .footer p {
