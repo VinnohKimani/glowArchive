@@ -9,14 +9,14 @@ body {
   align-items: center;
   width: 100%;
 }
-#title h1{
+#title h1 {
   font-family: fantasy;
-    font-weight: bold;
-    color: white;
+  font-weight: bold;
+  color: white;
 }
-#title h1:hover{
+#title h1:hover {
   cursor: pointer;
-  color:black;
+  color: black;
 }
 #header {
   background-color: deeppink;
@@ -105,4 +105,8 @@ body {
     width: 80%;
     margin: 0 auto;
   }
+}
+body {
+  background-image: url("images/landingpage.jpeg");
+  background-size: cover;
 }
