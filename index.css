@@ -68,28 +68,13 @@ body {
   border-top: 1px solid rgba(199, 154, 107, 0.3);
   bottom: 0%;
 }
-/* #content {
-  margin-top: 30px;
-  padding: 50px;
-}
-#content p {
-  color: black;
-  font-family: fantasy;
-  max-width: 200px;
-  font-weight: 900;
-  font-size: larger;
-  color: black;
-}
-#content p:hover {
-  cursor: pointer;
-} */
 .hero {
   height: 80vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 60px;
+  padding: 80px;
 }
 
 .hero-content {
@@ -104,7 +89,7 @@ body {
 .hero h1 {
   font-size: 3.5rem;
   font-family: fantasy;
-  color: var(--primary-pink);
+  color: deeppink;
   margin-bottom: 1rem;
 }
 
